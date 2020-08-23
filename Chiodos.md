@@ -1,0 +1,2 @@
+All's Well That Ends Well (2005)
+- [Baby You Wouldn't Last a Minute on the Creek](https://github.com/bandwiches/Rocksmith-CDLC/raw/master/Chiodos/All's%20Well%20That%20Ends%20Well/Chiodos_Baby-You-Wouldn't-Last-A-Minute-On-The-Creek_v2_p.psarc)

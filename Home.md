@@ -10,3 +10,5 @@ This a repo of CDLC transposed by me, BANDWICHES.  All Rocksmith CDLC is based o
   * Someday Came Suddenly (2008)
 * [Chiodos](Chiodos)
   * All's Well That Ends Well (2005)
+* [Silverstein](Silverstein)
+  * A Beautiful Place to Drown (2020)
